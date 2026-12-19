@@ -16,10 +16,14 @@ add_executable(spoofiq_tests
     config_manager_tests.cpp
     panel_registry_tests.cpp
     overlay_canvas_tests.cpp
+    i18n_tests.cpp
+    font_manager_tests.cpp
+    ui_i18n_tests.cpp
 )
 
 target_link_libraries(spoofiq_tests PRIVATE
     spoofiq_core
+    spoofiq_ui
     Catch2::Catch2WithMain
     Threads::Threads
 )
